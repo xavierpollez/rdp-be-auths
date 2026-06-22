@@ -240,7 +240,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/attributi_aggiuntivi"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "attributi",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._14_dv.RegoleController#removeAllRegole(Integer, Integer, Derivabile)",
@@ -250,7 +255,12 @@
     "patterns": [
       "/progetto/{idProgetto}/{derivabile}/regola",
       "/progetto/{idProgetto}/qualificazione/{idQualificazione}/regola"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._09_prog.CategoriaController#getCategorie()",
@@ -259,7 +269,8 @@
     ],
     "patterns": [
       "/categoria"
-    ]
+    ],
+    "all-access": true
   },
   {
     "handler": "it.pon2._24_cons.LockController#relockBatch(Integer, Integer, String)",
@@ -268,7 +279,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal/{idSal}/consuntivato/relock"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>cons",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._14_dv.ManualeController#getRegoleManuali(Integer, Integer, Derivabile)",
@@ -278,7 +294,12 @@
     "patterns": [
       "/progetto/{idProgetto}/{derivabile}/manuale",
       "/progetto/{idProgetto}/qualificazione/{idQualificazione}/manuale"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._03_elaborazioni.elab_switch._04_controllers.ElabSwitchController#elabora(int)",
@@ -297,7 +318,12 @@
     "patterns": [
       "/progetto/{idProgetto}/{derivabile}/single_value",
       "/progetto/{idProgetto}/qualificazione/{idQualificazione}/single_value"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._20_sal.SalController#appendSal(Integer, String)",
@@ -306,7 +332,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._42_voce_pi.VocePiController#getVocePi(Integer)",
@@ -316,7 +347,12 @@
     "patterns": [
       "/progetto/{idProgetto}/macro_voce/{idMacroVoce}/voce_pi/{idVocePi}",
       "/progetto/{idProgetto}/voce_pi/{idVocePi}"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog>budget",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._02_rendpers._04_controllers.RendPersV3Controller#delete(int, int)",
@@ -334,7 +370,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/qualificazione/{idQualificazione}/qualificativo/{idQualificativo}"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._29_erogazioni.ErogazioniController#getErogazione(Integer)",
@@ -343,7 +384,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal/{idSal}/erogazione/{idErogazione}"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog>erogazioni",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._04_rapportini._04_controllers.RapportiniController#download(ProjectStartEnd)",
@@ -362,7 +408,12 @@
     "patterns": [
       "/progetto/{idProgetto}/{derivabile}/regola/{idRegola}",
       "/progetto/{idProgetto}/qualificazione/{idQualificazione}/regola/{idRegola}"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._14_dv.ManualeController#removeAllManuale(Integer, Integer, Derivabile)",
@@ -372,7 +423,12 @@
     "patterns": [
       "/progetto/{idProgetto}/{derivabile}/manuale",
       "/progetto/{idProgetto}/qualificazione/{idQualificazione}/manuale"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._16_spese.SpeseController#getSpese(Integer, Integer)",
@@ -381,7 +437,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/voce/{idVoce}/spese/{idSpese}"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog>spese",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._18_files._04_controllers.FilesController#downloadFile(Integer)",
@@ -408,7 +469,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal/{idSal}"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._20_sal.DefaultSalConfigurazioneController#getDefaultByProgetto(Integer)",
@@ -417,7 +483,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/default_sal_configurazione"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._29_erogazioni.ErogazioniController#createErogazione(Integer, String)",
@@ -426,7 +497,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal/{idSal}/erogazione"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>erogazioni",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._20_sal.DefaultSalConfigurazioneController#updateFile(Integer, MultipartFile)",
@@ -435,7 +511,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/default_sal_configurazione/file"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._42_voce_pi.VocePiController#createVocePi(Integer, Integer, String)",
@@ -444,7 +525,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/macro_voce/{idMacroVoce}/voce_pi"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>budget",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._17_uploads._04_controllers.UploadTypesController#getUploadTypes()",
@@ -462,7 +548,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal/{idSal}/erogazione/{idErogazione}"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>erogazioni",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._13_attributi_aggiuntivi.AttributiAggiuntiviController#updateQualificazione(Integer, Integer, String)",
@@ -471,7 +562,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/qualificazione/{idQualificazione}"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._20_sal.SalController#getSalsByProgetto(Integer)",
@@ -480,7 +576,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._14_dv.ManualeController#getRegolaManuale(Integer, Integer, Derivabile, Integer)",
@@ -490,7 +591,12 @@
     "patterns": [
       "/progetto/{idProgetto}/qualificazione/{idQualificazione}/manuale/{idManuale}",
       "/progetto/{idProgetto}/{derivabile}/manuale/{idManuale}"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._14_dv.RegoleController#removeDefinizione(Integer, Integer, Derivabile, Integer)",
@@ -500,7 +606,12 @@
     "patterns": [
       "/progetto/{idProgetto}/{derivabile}/regola/{idRegola}",
       "/progetto/{idProgetto}/qualificazione/{idQualificazione}/regola/{idRegola}"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._12_as.AssegnazioniController#getRisorseAndProfili(Integer, String)",
@@ -509,7 +620,8 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/pool"
-    ]
+    ],
+    "disattivare": true
   },
   {
     "handler": "it.pon2._20_sal.SalConfigurazioneController#getConfigurazioneFile(Integer, Integer)",
@@ -518,7 +630,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal/{idSal}/configurazione/file"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._16_spese.SpeseController#deleteSpese(Integer, Integer, Integer)",
@@ -527,7 +644,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/voce/{idVoce}/spese/{idSpese}"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>spese",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._16_spese.SpeseGeneraliDominioController#updateDominio(Integer, String)",
@@ -536,7 +658,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/spese_generali/dominio"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._32_rapp._04_controllers.SalRapportiniController#downloadRapportini(Integer, String)",
@@ -545,7 +672,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/rapportini/download"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._19_dashboard.DashboardController#getStatisticsRisorse(String)",
@@ -581,7 +713,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal/{idSal}/configurazione"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._13_attributi_aggiuntivi.AttributiAggiuntiviController#createQualificazione(Integer, String)",
@@ -590,7 +727,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/qualificazione"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._01_presenze._04_controllers.DeleteController#delete(String, int)",
@@ -608,7 +750,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/macro_voce/{idMacroVoce}/voce_pi"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog>budget",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._14_dv.ManualeController#removeDefinizione(Integer, Integer, Derivabile, Integer)",
@@ -618,7 +765,12 @@
     "patterns": [
       "/progetto/{idProgetto}/qualificazione/{idQualificazione}/manuale/{idManuale}",
       "/progetto/{idProgetto}/{derivabile}/manuale/{idManuale}"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._06_tag._04_controllers.TagControllerV3#insert(TagDTOV3)",
@@ -636,7 +788,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/macro_voce/{idMacroVoce}/voce_pi/{idVocePi}"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>budget",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._10_config.GenerazioneAttivitaController#getConfigurazione(Integer)",
@@ -645,7 +802,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/generazione-attivita"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._14_dv.ManualeController#insertRegole(Integer, Integer, Derivabile, String)",
@@ -655,7 +817,12 @@
     "patterns": [
       "/progetto/{idProgetto}/{derivabile}/manuale/batch",
       "/progetto/{idProgetto}/qualificazione/{idQualificazione}/manuale/batch"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._03_elaborazioni.elab_switch._04_controllers.ElabSwitchController#diselabora(int)",
@@ -673,7 +840,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/riepilogo_voci"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog>budget",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._06_tag._04_controllers.TagContentControllerV3#get(long)",
@@ -685,9 +857,9 @@
     ],
     "permission": {
       "modalita": "read",
-      "tipo": "prog-op",
-      "prog": "any"
-    }
+      "domain": "tag"
+    },
+    "disattivare": true
   },
   {
     "handler": "it.pon2._11_att.AttivitaController#getAttivita(Integer)",
@@ -700,9 +872,11 @@
     ],
     "permission": {
       "modalita": "read",
-      "tipo": "prog-op",
-      "prog": "this"
-    }
+      "domain": "prog",
+      "params": ["idProgetto"]
+    },
+    "disattivare": true,
+    "disattivareSolo": "/attivita/{idAttivita}"
   },
   {
     "handler": "it.pon2._16_spese.VoceController#deleteVoce(Integer, Integer, Integer)",
@@ -714,8 +888,8 @@
     ],
     "permission": {
       "modalita": "write",
-      "tipo": "prog-budget",
-      "prog": "this"
+      "domain": "prog>budget",
+      "params": ["idProgetto"]
     }
   },
   {
@@ -726,11 +900,7 @@
     "patterns": [
       "/cons_operations"
     ],
-    "permission": {
-      "modalita": "read",
-      "tipo": "op",
-      "prog": "any"
-    }
+    "all-access": true
   },
   {
     "handler": "it.pon2._10_config.PartizioniController#updatePartizione(Integer, Integer, String)",
@@ -739,7 +909,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/partizione/{idPartizione}"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._37_reports.ExportController#downloadErogazioniReport(String)",
@@ -748,7 +923,11 @@
     ],
     "patterns": [
       "/reports/erogazioni"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog>erogazioni",
+    }
   },
   {
     "handler": "it.pon2._07_at._04_controllers.Attributi2Controller#getAllFamiglie()",
@@ -757,7 +936,11 @@
     ],
     "patterns": [
       "/attributi/v2"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "attributi"
+    }
   },
   {
     "handler": "it.pon2._08_ar.RisorsaProfiliController#getProfili(Integer)",
@@ -766,7 +949,11 @@
     ],
     "patterns": [
       "/risorse/{idRisorsa}/profili"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "ris>profili"
+    }
   },
   {
     "handler": "it.pon2._06_tag._04_controllers.TagControllerV3#get()",
@@ -775,7 +962,8 @@
     ],
     "patterns": [
       "/tag/v3"
-    ]
+    ],
+    "disattivare": true
   },
   {
     "handler": "it.pon2._02_rendpers._04_controllers.RendPersV3Controller#batchGet(List)",
@@ -784,7 +972,11 @@
     ],
     "patterns": [
       "/rendpers/v3/batch-get"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "rpers"
+    }
   },
   {
     "handler": "it.pon2._20_sal.DefaultSalConfigurazioneController#updateJson(Integer, String)",
@@ -793,7 +985,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/default_sal_configurazione"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._12_as.AssegnazioniController#disassegna(String)",
@@ -802,7 +999,8 @@
     ],
     "patterns": [
       "/rimuovere_assegnazione"
-    ]
+    ],
+    "disattivare": true
   },
   {
     "handler": "it.pon2._15_t_tables._04_controllers.T_TablesController#getT_tablesStatus()",
@@ -811,7 +1009,8 @@
     ],
     "patterns": [
       "/timeline_tables/status"
-    ]
+    ],
+    "all-access": true
   },
   {
     "handler": "it.pon2._16_spese.SpeseController#getAllSpese(Integer)",
@@ -820,7 +1019,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/spese"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog>spese",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._14_dv.SingleValueController#getSingleValue(Integer, Integer, Derivabile)",
@@ -830,7 +1034,12 @@
     "patterns": [
       "/progetto/{idProgetto}/{derivabile}/single_value",
       "/progetto/{idProgetto}/qualificazione/{idQualificazione}/single_value"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._13_attributi_aggiuntivi.AttributiAggiuntiviController#createQualificativo(Integer, Integer, String)",
@@ -839,7 +1048,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/qualificazione/{idQualificazione}/qualificativo"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._08_ar.RisorseController#updateRisorsa(Integer, String)",
@@ -866,7 +1080,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._16_spese.MacroVoceController#updateMacroVoce(Integer, Integer, String)",
@@ -875,7 +1094,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/macro_voce/{idMacroVoce}"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "budget",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._20_sal.SalConfigurazioneController#updateFile(Integer, Integer, MultipartFile)",
@@ -884,7 +1108,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal/{idSal}/configurazione/file"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>conf",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._20_sal.SalStatoController#avanzareStato(Integer, Integer)",
@@ -893,7 +1122,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal/{idSal}/avanzareStato"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>sal-stato",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._16_spese.VoceController#updateVoce(Integer, Integer, Integer, String)",
@@ -902,7 +1136,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/macro_voce/{idMacroVoce}/voce/{idVoce}"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>budget",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._16_spese.FornitoreController#updateFornitore(Integer, String)",
@@ -920,7 +1159,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/macro_voce/{idMacroVoce}/voce"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>budget",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._24_cons.LockController#unlockBatch(Integer, Integer, String)",
@@ -929,7 +1173,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal/{idSal}/consuntivato/unlock"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>cons",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._16_spese.VoceController#getVoce(Integer)",
@@ -939,7 +1188,12 @@
     "patterns": [
       "/progetto/{idProgetto}/voce/{idVoce}",
       "/progetto/{idProgetto}/macro_voce/{idMacroVoce}/voce/{idVoce}"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog>budget",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._09_prog.ProgettoController#deleteProgetto(Integer)",
@@ -948,7 +1202,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>DELETION",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._06_tag._04_controllers.CongelazioneControllerV3#congela(long)",
@@ -957,7 +1216,8 @@
     ],
     "patterns": [
       "/tag/v3/{idTag}/congela"
-    ]
+    ],
+    "disattivare": true
   },
   {
     "handler": "it.pon2._16_spese.FornitoreController#getFornitori()",
@@ -975,7 +1235,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/voce/{idVoce}/spese"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>spese",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._24_cons.UpdatePeriodoConsController#updateBatch(Integer, Integer, String)",
@@ -984,7 +1249,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal/{idSal}/consuntivato/update_periodo_consuntivazione"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>cons",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._42_voce_pi.VocePiController#getAllVociPi(Integer)",
@@ -1065,7 +1335,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal/{idSal}/consuntivato"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>cons",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._45_periodo_inizio_previsione.PeriodoConsuntivazioneCompletaController#set(Integer, String)",
@@ -1119,7 +1394,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal/{idSal}/consuntivato/rettifica-ammesso"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>cons",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._06_tag._04_controllers.CongelazioneControllerV3#scongela(long)",
@@ -1137,7 +1417,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/voce/{idVoce}/spese"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog>spese",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._13_attributi_aggiuntivi.AttributiAggiuntiviController#deleteQualificazione(Integer, Integer, Integer)",
@@ -1191,7 +1476,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal/{idSal}/consuntivato"
-    ]
+    ],
+    "permission": {
+      "modalita": "read",
+      "domain": "prog>cons",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#errorHtml(HttpServletRequest, HttpServletResponse)",
@@ -1297,7 +1587,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal/{idSal}/consuntivato/riallinea"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>cons",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._29_erogazioni.ErogazioniController#updateErogazione(Integer, Integer, String)",
@@ -1333,7 +1628,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/voce/{idVoce}/spese/{idSpese}"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>spese",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._17_uploads._04_controllers.UploadController#createUpload(Integer, MultipartFile, String, UserInfoUserDetails)",
@@ -1540,7 +1840,12 @@
     ],
     "patterns": [
       "/progetto/{idProgetto}/sal/{idSal}/consuntivato/deconsuntivazione"
-    ]
+    ],
+    "permission": {
+      "modalita": "write",
+      "domain": "prog>cons",
+      "params": ["idProgetto"]
+    }
   },
   {
     "handler": "it.pon2._36_dashboard_consuntivato.DashboardConsuntivatoController#getStatisticsProg()",
