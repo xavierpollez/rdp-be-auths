@@ -7,6 +7,9 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class AuthsApplication {
 
 	public static void main(String[] args) {
+		/*SpringApplication app = new SpringApplication(AuthsApplication.class);
+		app.addListeners(new EnvironmentDumpListener());
+		app.run(args);*/
 		SpringApplication.run(AuthsApplication.class, args);
 	}
 
