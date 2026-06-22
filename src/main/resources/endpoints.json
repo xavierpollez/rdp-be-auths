@@ -1,0 +1,1970 @@
+[
+  {
+    "handler": "Actuator web endpoint 'metrics'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/metrics"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'threaddump'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/threaddump"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'beans'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/beans"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'conditions'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/conditions"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'health-path'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/health/**"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'sbom'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/sbom"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'threaddump'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/threaddump"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'caches-cache'",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/actuator/caches/{cache}"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'caches'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/caches"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'info'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/info"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'env'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/env"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'caches-cache'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/caches/{cache}"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'heapdump'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/heapdump"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'health'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/health"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'loggers'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/loggers"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'env-toMatch'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/env/{toMatch}"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'configprops-prefix'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/configprops/{prefix}"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'sbom-id'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/sbom/{id}"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'loggers-name'",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/actuator/loggers/{name}"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'scheduledtasks'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/scheduledtasks"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'mappings'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/mappings"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'caches'",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/actuator/caches"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'loggers-name'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/loggers/{name}"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'configprops'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/configprops"
+    ]
+  },
+  {
+    "handler": "Actuator root web endpoint",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator"
+    ]
+  },
+  {
+    "handler": "Actuator web endpoint 'metrics-requiredMetricName'",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/metrics/{requiredMetricName}"
+    ]
+  },
+  {
+    "handler": "it.pon2._13_attributi_aggiuntivi.AttributiAggiuntiviController#getAttributiAggiuntivi(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/attributi_aggiuntivi"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.RegoleController#removeAllRegole(Integer, Integer, Derivabile)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/{derivabile}/regola",
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/regola"
+    ]
+  },
+  {
+    "handler": "it.pon2._09_prog.CategoriaController#getCategorie()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/categoria"
+    ]
+  },
+  {
+    "handler": "it.pon2._24_cons.LockController#relockBatch(Integer, Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/consuntivato/relock"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.ManualeController#getRegoleManuali(Integer, Integer, Derivabile)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/{derivabile}/manuale",
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/manuale"
+    ]
+  },
+  {
+    "handler": "it.pon2._03_elaborazioni.elab_switch._04_controllers.ElabSwitchController#elabora(int)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/rapportini/elaborate/{periodo}"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.SingleValueController#removeAllRegole(Integer, Integer, Derivabile)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/{derivabile}/single_value",
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/single_value"
+    ]
+  },
+  {
+    "handler": "it.pon2._20_sal.SalController#appendSal(Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal"
+    ]
+  },
+  {
+    "handler": "it.pon2._42_voce_pi.VocePiController#getVocePi(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/macro_voce/{idMacroVoce}/voce_pi/{idVocePi}",
+      "/progetto/{idProgetto}/voce_pi/{idVocePi}"
+    ]
+  },
+  {
+    "handler": "it.pon2._02_rendpers._04_controllers.RendPersV3Controller#delete(int, int)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/rendpers/v3/{idRisorsa}/{periodo}"
+    ]
+  },
+  {
+    "handler": "it.pon2._13_attributi_aggiuntivi.AttributiAggiuntiviController#updateQualificativo(Integer, Integer, Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/qualificativo/{idQualificativo}"
+    ]
+  },
+  {
+    "handler": "it.pon2._29_erogazioni.ErogazioniController#getErogazione(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/erogazione/{idErogazione}"
+    ]
+  },
+  {
+    "handler": "it.pon2._04_rapportini._04_controllers.RapportiniController#download(ProjectStartEnd)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/rapportini/download"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.RegoleController#getRegola(Integer, Integer, Derivabile, Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/{derivabile}/regola/{idRegola}",
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/regola/{idRegola}"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.ManualeController#removeAllManuale(Integer, Integer, Derivabile)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/{derivabile}/manuale",
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/manuale"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.SpeseController#getSpese(Integer, Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/voce/{idVoce}/spese/{idSpese}"
+    ]
+  },
+  {
+    "handler": "it.pon2._18_files._04_controllers.FilesController#downloadFile(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/download/{idFile}"
+    ]
+  },
+  {
+    "handler": "it.pon2._19_dashboard.DashboardController#getStatisticsProg()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/dashboard/statistics_prog"
+    ]
+  },
+  {
+    "handler": "it.pon2._20_sal.SalController#updateSal(Integer, Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}"
+    ]
+  },
+  {
+    "handler": "it.pon2._20_sal.DefaultSalConfigurazioneController#getDefaultByProgetto(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/default_sal_configurazione"
+    ]
+  },
+  {
+    "handler": "it.pon2._29_erogazioni.ErogazioniController#createErogazione(Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/erogazione"
+    ]
+  },
+  {
+    "handler": "it.pon2._20_sal.DefaultSalConfigurazioneController#updateFile(Integer, MultipartFile)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/default_sal_configurazione/file"
+    ]
+  },
+  {
+    "handler": "it.pon2._42_voce_pi.VocePiController#createVocePi(Integer, Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/macro_voce/{idMacroVoce}/voce_pi"
+    ]
+  },
+  {
+    "handler": "it.pon2._17_uploads._04_controllers.UploadTypesController#getUploadTypes()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/caricamenti/upload_type"
+    ]
+  },
+  {
+    "handler": "it.pon2._29_erogazioni.ErogazioniController#deleteErogazione(Integer, Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/erogazione/{idErogazione}"
+    ]
+  },
+  {
+    "handler": "it.pon2._13_attributi_aggiuntivi.AttributiAggiuntiviController#updateQualificazione(Integer, Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}"
+    ]
+  },
+  {
+    "handler": "it.pon2._20_sal.SalController#getSalsByProgetto(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.ManualeController#getRegolaManuale(Integer, Integer, Derivabile, Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/manuale/{idManuale}",
+      "/progetto/{idProgetto}/{derivabile}/manuale/{idManuale}"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.RegoleController#removeDefinizione(Integer, Integer, Derivabile, Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/{derivabile}/regola/{idRegola}",
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/regola/{idRegola}"
+    ]
+  },
+  {
+    "handler": "it.pon2._12_as.AssegnazioniController#getRisorseAndProfili(Integer, String)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/pool"
+    ]
+  },
+  {
+    "handler": "it.pon2._20_sal.SalConfigurazioneController#getConfigurazioneFile(Integer, Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/configurazione/file"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.SpeseController#deleteSpese(Integer, Integer, Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/voce/{idVoce}/spese/{idSpese}"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.SpeseGeneraliDominioController#updateDominio(Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/spese_generali/dominio"
+    ]
+  },
+  {
+    "handler": "it.pon2._32_rapp._04_controllers.SalRapportiniController#downloadRapportini(Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/rapportini/download"
+    ]
+  },
+  {
+    "handler": "it.pon2._19_dashboard.DashboardController#getStatisticsRisorse(String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/dashboard/statistics_risorse"
+    ]
+  },
+  {
+    "handler": "it.pon2._17_uploads._04_controllers.UploadController#getUpload(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/caricamenti/upload/{idUpload}"
+    ]
+  },
+  {
+    "handler": "it.pon2.log.LogFileController#getTraceLogFile()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/logfile/trace"
+    ]
+  },
+  {
+    "handler": "it.pon2._20_sal.SalConfigurazioneController#updateJson(Integer, Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/configurazione"
+    ]
+  },
+  {
+    "handler": "it.pon2._13_attributi_aggiuntivi.AttributiAggiuntiviController#createQualificazione(Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/qualificazione"
+    ]
+  },
+  {
+    "handler": "it.pon2._01_presenze._04_controllers.DeleteController#delete(String, int)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/presenze/{tipo}/{periodo}"
+    ]
+  },
+  {
+    "handler": "it.pon2._42_voce_pi.VocePiController#getVociPi(Integer, Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/macro_voce/{idMacroVoce}/voce_pi"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.ManualeController#removeDefinizione(Integer, Integer, Derivabile, Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/manuale/{idManuale}",
+      "/progetto/{idProgetto}/{derivabile}/manuale/{idManuale}"
+    ]
+  },
+  {
+    "handler": "it.pon2._06_tag._04_controllers.TagControllerV3#insert(TagDTOV3)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/tag/v3"
+    ]
+  },
+  {
+    "handler": "it.pon2._42_voce_pi.VocePiController#deleteVocePi(Integer, Integer, Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/macro_voce/{idMacroVoce}/voce_pi/{idVocePi}"
+    ]
+  },
+  {
+    "handler": "it.pon2._10_config.GenerazioneAttivitaController#getConfigurazione(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/generazione-attivita"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.ManualeController#insertRegole(Integer, Integer, Derivabile, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/{derivabile}/manuale/batch",
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/manuale/batch"
+    ]
+  },
+  {
+    "handler": "it.pon2._03_elaborazioni.elab_switch._04_controllers.ElabSwitchController#diselabora(int)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/presenze/avanzamento/{periodo}"
+    ]
+  },
+  {
+    "handler": "it.pon2._75_riepilogo_voci.RiepilogoVociController#getRiepilogoVoci(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/riepilogo_voci"
+    ]
+  },
+  {
+    "handler": "it.pon2._06_tag._04_controllers.TagContentControllerV3#get(long)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/tag/v3/{idTag}/rpers"
+    ],
+    "permission": {
+      "modalita": "read",
+      "tipo": "prog-op",
+      "prog": "any"
+    }
+  },
+  {
+    "handler": "it.pon2._11_att.AttivitaController#getAttivita(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/attivita/{idAttivita}",
+      "/progetto/{idProgetto}/attivita/{idAttivita}"
+    ],
+    "permission": {
+      "modalita": "read",
+      "tipo": "prog-op",
+      "prog": "this"
+    }
+  },
+  {
+    "handler": "it.pon2._16_spese.VoceController#deleteVoce(Integer, Integer, Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/macro_voce/{idMacroVoce}/voce/{idVoce}"
+    ],
+    "permission": {
+      "modalita": "write",
+      "tipo": "prog-budget",
+      "prog": "this"
+    }
+  },
+  {
+    "handler": "it.pon2._20_sal.OperationsController#getOperations()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/cons_operations"
+    ],
+    "permission": {
+      "modalita": "read",
+      "tipo": "op",
+      "prog": "any"
+    }
+  },
+  {
+    "handler": "it.pon2._10_config.PartizioniController#updatePartizione(Integer, Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/partizione/{idPartizione}"
+    ]
+  },
+  {
+    "handler": "it.pon2._37_reports.ExportController#downloadErogazioniReport(String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/reports/erogazioni"
+    ]
+  },
+  {
+    "handler": "it.pon2._07_at._04_controllers.Attributi2Controller#getAllFamiglie()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/attributi/v2"
+    ]
+  },
+  {
+    "handler": "it.pon2._08_ar.RisorsaProfiliController#getProfili(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/risorse/{idRisorsa}/profili"
+    ]
+  },
+  {
+    "handler": "it.pon2._06_tag._04_controllers.TagControllerV3#get()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/tag/v3"
+    ]
+  },
+  {
+    "handler": "it.pon2._02_rendpers._04_controllers.RendPersV3Controller#batchGet(List)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/rendpers/v3/batch-get"
+    ]
+  },
+  {
+    "handler": "it.pon2._20_sal.DefaultSalConfigurazioneController#updateJson(Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/default_sal_configurazione"
+    ]
+  },
+  {
+    "handler": "it.pon2._12_as.AssegnazioniController#disassegna(String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/rimuovere_assegnazione"
+    ]
+  },
+  {
+    "handler": "it.pon2._15_t_tables._04_controllers.T_TablesController#getT_tablesStatus()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/timeline_tables/status"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.SpeseController#getAllSpese(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/spese"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.SingleValueController#getSingleValue(Integer, Integer, Derivabile)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/{derivabile}/single_value",
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/single_value"
+    ]
+  },
+  {
+    "handler": "it.pon2._13_attributi_aggiuntivi.AttributiAggiuntiviController#createQualificativo(Integer, Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/qualificativo"
+    ]
+  },
+  {
+    "handler": "it.pon2._08_ar.RisorseController#updateRisorsa(Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/risorse/{idRisorsa}"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.FornitoreController#createFornitore(String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/fornitore"
+    ]
+  },
+  {
+    "handler": "it.pon2._09_prog.ProgettoController#getProgetto(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.MacroVoceController#updateMacroVoce(Integer, Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/macro_voce/{idMacroVoce}"
+    ]
+  },
+  {
+    "handler": "it.pon2._20_sal.SalConfigurazioneController#updateFile(Integer, Integer, MultipartFile)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/configurazione/file"
+    ]
+  },
+  {
+    "handler": "it.pon2._20_sal.SalStatoController#avanzareStato(Integer, Integer)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/avanzareStato"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.VoceController#updateVoce(Integer, Integer, Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/macro_voce/{idMacroVoce}/voce/{idVoce}"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.FornitoreController#updateFornitore(Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/fornitore/{idFornitore}"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.VoceController#createVoce(Integer, Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/macro_voce/{idMacroVoce}/voce"
+    ]
+  },
+  {
+    "handler": "it.pon2._24_cons.LockController#unlockBatch(Integer, Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/consuntivato/unlock"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.VoceController#getVoce(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/voce/{idVoce}",
+      "/progetto/{idProgetto}/macro_voce/{idMacroVoce}/voce/{idVoce}"
+    ]
+  },
+  {
+    "handler": "it.pon2._09_prog.ProgettoController#deleteProgetto(Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}"
+    ]
+  },
+  {
+    "handler": "it.pon2._06_tag._04_controllers.CongelazioneControllerV3#congela(long)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/tag/v3/{idTag}/congela"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.FornitoreController#getFornitori()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/fornitore"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.SpeseController#createSpese(Integer, Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/voce/{idVoce}/spese"
+    ]
+  },
+  {
+    "handler": "it.pon2._24_cons.UpdatePeriodoConsController#updateBatch(Integer, Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/consuntivato/update_periodo_consuntivazione"
+    ]
+  },
+  {
+    "handler": "it.pon2._42_voce_pi.VocePiController#getAllVociPi(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/voce_pi"
+    ]
+  },
+  {
+    "handler": "it.pon2._80_user_data.UserDataController#getUserData(Long)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/user/{userId}/data"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.VoceController#getVoci(Integer, Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/macro_voce/{idMacroVoce}/voce"
+    ]
+  },
+  {
+    "handler": "it.pon2.security._04_controllers.LoginController#dashboard()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/dashboard"
+    ]
+  },
+  {
+    "handler": "it.pon2._17_uploads._04_controllers.ElaborazioneController#elabora(Integer)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/caricamenti/upload/{idUpload}/elabora"
+    ]
+  },
+  {
+    "handler": "it.pon2._09_prog.CategoriaController#updateCategoria(Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/categoria/{idCategoria}"
+    ]
+  },
+  {
+    "handler": "it.pon2._11_att.AttivitaController#updateAttivita(Integer, Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/attivita/{idAttivita}"
+    ]
+  },
+  {
+    "handler": "it.pon2._12_as.AssegnazioniController#assegna(String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/aggiungere_assegnazione"
+    ]
+  },
+  {
+    "handler": "it.pon2._24_cons.ConsuntivazioneController#consuntivaSpese(Integer, Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/consuntivato"
+    ]
+  },
+  {
+    "handler": "it.pon2._45_periodo_inizio_previsione.PeriodoConsuntivazioneCompletaController#set(Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/periodo-consuntivazione-completa"
+    ]
+  },
+  {
+    "handler": "it.pon2._09_prog.ProgettoController#createProgetto(String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto"
+    ]
+  },
+  {
+    "handler": "it.pon2._37_reports.ExportController#downloadBudgetReport(String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/reports/budget"
+    ]
+  },
+  {
+    "handler": "it.pon2._17_uploads._04_controllers.UploadController#getUploadInTypeContext(Integer, Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/caricamenti/upload_type/{idUploadType}/upload/{idUpload}"
+    ]
+  },
+  {
+    "handler": "it.pon2.log.LogFileController#getErrorLogFile()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/logfile/error"
+    ]
+  },
+  {
+    "handler": "it.pon2._24_cons.RettificaAmmessoController#rettificaBatch(Integer, Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/consuntivato/rettifica-ammesso"
+    ]
+  },
+  {
+    "handler": "it.pon2._06_tag._04_controllers.CongelazioneControllerV3#scongela(long)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/tag/v3/{idTag}/scongela"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.SpeseController#getSpeseByVoce(Integer, Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/voce/{idVoce}/spese"
+    ]
+  },
+  {
+    "handler": "it.pon2._13_attributi_aggiuntivi.AttributiAggiuntiviController#deleteQualificazione(Integer, Integer, Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/qualificativo/{idQualificativo}"
+    ]
+  },
+  {
+    "handler": "it.pon2.security._04_controllers.LoginController#updatePassword(UpdatePasswordRequest)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/users/me/password"
+    ]
+  },
+  {
+    "handler": "it.pon2._02_rendpers._04_controllers.RendPersV3Controller#put(int, int, List)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/rendpers/v3/{idRisorsa}/{periodo}"
+    ]
+  },
+  {
+    "handler": "it.pon2._29_erogazioni.ErogazioniMetadataController#getTipiErogazione()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/metadata/erogazioni/tipi"
+    ]
+  },
+  {
+    "handler": "it.pon2._09_prog.ProgettoController#updateProgetto(Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}"
+    ]
+  },
+  {
+    "handler": "it.pon2._24_cons.ConsuntivazioneController#getConsuntivato(Integer, Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/consuntivato"
+    ]
+  },
+  {
+    "handler": "org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#errorHtml(HttpServletRequest, HttpServletResponse)",
+    "methods": [],
+    "patterns": [
+      "/error"
+    ]
+  },
+  {
+    "handler": "it.pon2._29_erogazioni.ErogazioniController#getErogazioniBySal(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/erogazioni"
+    ]
+  },
+  {
+    "handler": "it.pon2._09_prog.ProgettoController#getProgetto()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.SpeseGeneraliDominioController#getDominio(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/spese_generali/dominio"
+    ]
+  },
+  {
+    "handler": "it.pon2._10_config.PartizioniController#createPartizione(Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/partizione"
+    ]
+  },
+  {
+    "handler": "it.pon2._13_attributi_aggiuntivi.AttributiAggiuntiviController#deleteQualificazione(Integer, Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}"
+    ]
+  },
+  {
+    "handler": "it.pon2._17_uploads._04_controllers.ElaborazioneController#downloadResoconto(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/caricamenti/upload/{idUpload}/resoconto"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.MacroVoceController#createMacroVoce(Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/macro_voce"
+    ]
+  },
+  {
+    "handler": "it.pon2._20_sal.SalConfigurazioneController#getConfigBySal(Integer, Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/configurazione"
+    ]
+  },
+  {
+    "handler": "it.pon2._24_cons.ConsuntivabiliController#getConsuntivabili(Integer, Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/consuntivabili"
+    ]
+  },
+  {
+    "handler": "it.pon2._78_all_voce.AllVoceController#getAllVoce(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/all_voce"
+    ]
+  },
+  {
+    "handler": "it.pon2._24_cons.RiallineamentoController#realignBatch(Integer, Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/consuntivato/riallinea"
+    ]
+  },
+  {
+    "handler": "it.pon2._29_erogazioni.ErogazioniController#updateErogazione(Integer, Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/erogazione/{idErogazione}"
+    ]
+  },
+  {
+    "handler": "it.pon2._10_config.ConfigurazioneController2#getConfigurazione(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/configurazione"
+    ]
+  },
+  {
+    "handler": "it.pon2._36_dashboard_consuntivato.DashboardConsuntivatoController#getStatisticsRisorse(String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/dashboard_consuntivato/statistics_risorse"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.SpeseController#updateSpese(Integer, Integer, Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/voce/{idVoce}/spese/{idSpese}"
+    ]
+  },
+  {
+    "handler": "it.pon2._17_uploads._04_controllers.UploadController#createUpload(Integer, MultipartFile, String, UserInfoUserDetails)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/caricamenti/upload_type/{idUploadType}/upload"
+    ]
+  },
+  {
+    "handler": "it.pon2._80_user_data.UserDataController#putUserData(Long, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/user/{userId}/data"
+    ]
+  },
+  {
+    "handler": "it.pon2._10_config.PartizioniController#getPartizioniByProgetto(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/partizione"
+    ]
+  },
+  {
+    "handler": "it.pon2._36_dashboard_consuntivato.DashboardConsuntivatoController#getStatisticsCosti()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/dashboard_consuntivato/statistics_costi"
+    ]
+  },
+  {
+    "handler": "it.pon2._20_sal.ConfigurazioneEffettivaController#getConfigBySal(Integer, Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/configurazione_effettiva"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.MacroVoceController#getMacroVoci(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/macro_voce"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.ReorderRegoleController#getRegoleDerivabiliOrder(Integer, Derivabile)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/{derivabile}/regola/order"
+    ]
+  },
+  {
+    "handler": "it.pon2._42_voce_pi.VocePiController#updateVocePi(Integer, Integer, Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/macro_voce/{idMacroVoce}/voce_pi/{idVocePi}"
+    ]
+  },
+  {
+    "handler": "it.pon2.security._04_controllers.LoginController#doLogin(LoginRequest)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/doLogin"
+    ]
+  },
+  {
+    "handler": "it.pon2._11_att.AttivitaController#getAttivitaList()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/attivita"
+    ]
+  },
+  {
+    "handler": "it.pon2._10_config.PartizioniController#deletePartizione(Integer, Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/partizione/{idPartizione}"
+    ]
+  },
+  {
+    "handler": "it.pon2._32_rapp._04_controllers.SalRapportiniController#getRapportiniPerProgetto(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/rapportini"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.VoceController#getAllVoci(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/voce"
+    ]
+  },
+  {
+    "handler": "it.pon2.log.LogFileController#getInfoLogFile()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/actuator/logfile/info"
+    ]
+  },
+  {
+    "handler": "it.pon2._37_reports.ExportController#downloadLavoratoReport(String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/reports/lavorato"
+    ]
+  },
+  {
+    "handler": "it.pon2._20_sal.TypePeriodoController#getTypePeriodo()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/type_periodo"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.ReorderRegoleController#getRegoleQualificazioneOrder(Integer, Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/regola/order"
+    ]
+  },
+  {
+    "handler": "it.pon2._02_rendpers._04_controllers.RendPersV3Controller#getAll(Long)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/rendpers/v3"
+    ]
+  },
+  {
+    "handler": "it.pon2._17_uploads._04_controllers.UploadController#getUploadsByType(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/caricamenti/upload_type/{idUploadType}/upload"
+    ]
+  },
+  {
+    "handler": "it.pon2._08_ar.RisorseController#getRisorsa(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/risorse/{idRisorsa}"
+    ]
+  },
+  {
+    "handler": "it.pon2._08_ar.RisorseController#createRisorsa(String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/risorse"
+    ]
+  },
+  {
+    "handler": "it.pon2._06_tag._04_controllers.TagControllerV3#delete(long)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/tag/v3/{idTag}"
+    ]
+  },
+  {
+    "handler": "it.pon2._24_cons.ConsuntivazioneController#deconsuntivazioneBatch(Integer, Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}/consuntivato/deconsuntivazione"
+    ]
+  },
+  {
+    "handler": "it.pon2._36_dashboard_consuntivato.DashboardConsuntivatoController#getStatisticsProg()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/dashboard_consuntivato/statistics_prog"
+    ]
+  },
+  {
+    "handler": "it.pon2._08_ar.RisorseAndProfiliController#getRisorseAndProfili(String)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/risorse_and_profilo"
+    ]
+  },
+  {
+    "handler": "it.pon2._17_uploads._04_controllers.UploadController#getUploads()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/caricamenti/upload"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.MacroVoceController#getMacroVoce(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/macro_voce/{idMacroVoce}"
+    ]
+  },
+  {
+    "handler": "it.pon2._06_tag._04_controllers.TagContentControllerV3#insert(long, TagContentDTOV3)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/tag/v3/{idTag}/rpers"
+    ]
+  },
+  {
+    "handler": "it.pon2._11_att.AttivitaController#createAttivita(Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/attivita"
+    ]
+  },
+  {
+    "handler": "it.pon2._15_t_tables._04_controllers.T_TablesController#startT_tablesRefresh()",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/timeline_tables/refresh"
+    ]
+  },
+  {
+    "handler": "it.pon2._08_ar.RisorsaProfiliController#getProfiliWithAttrAgg(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/risorse/{idRisorsa}/profili_con_attributi_aggiuntivi"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.FornitoreController#getFornitore(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/fornitore/{idFornitore}"
+    ]
+  },
+  {
+    "handler": "it.pon2._19_dashboard.DashboardController#getStatisticsCosti()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/dashboard/statistics_costi"
+    ]
+  },
+  {
+    "handler": "it.pon2._10_config.PartizioniController#createPartizioneBatch(Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/partizione/batch"
+    ]
+  },
+  {
+    "handler": "it.pon2._08_ar.RisorseController#deleteRisorsa(Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/risorse/{idRisorsa}"
+    ]
+  },
+  {
+    "handler": "it.pon2._11_att.AttivitaController#createAttivitaBatch(Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/attivita/batch"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.SingleValueController#getSingleValue(Integer, Integer, Derivabile, Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/single_value/{idSingleValue}",
+      "/progetto/{idProgetto}/{derivabile}/single_value/{idSingleValue}"
+    ]
+  },
+  {
+    "handler": "it.pon2._37_reports.ExportController#downloadConsuntivatoReport(String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/reports/consuntivato"
+    ]
+  },
+  {
+    "handler": "it.pon2._20_sal.SalController#insertSal(Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/insert_libero"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.RegoleController#insertRegola(Integer, Integer, Derivabile, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/{derivabile}/regola",
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/regola"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.MacroVoceController#deleteMacroVoce(Integer, Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/macro_voce/{idMacroVoce}"
+    ]
+  },
+  {
+    "handler": "it.pon2._08_ar.RisorseController#getRisorse()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/risorse"
+    ]
+  },
+  {
+    "handler": "it.pon2._17_uploads._04_controllers.UploadController#deleteUpload(Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/caricamenti/upload/{idUpload}"
+    ]
+  },
+  {
+    "handler": "it.pon2._16_spese.FornitoreController#deleteFornitore(Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/fornitore/{idFornitore}"
+    ]
+  },
+  {
+    "handler": "it.pon2._20_sal.SalController#getSal(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}"
+    ]
+  },
+  {
+    "handler": "it.pon2._09_prog.ProgettoController#approvaProgetto(Integer)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/approvato"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.SingleValueController#insertSingleValue(Integer, Integer, Derivabile, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/{derivabile}/single_value",
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/single_value"
+    ]
+  },
+  {
+    "handler": "it.pon2._20_sal.DefaultSalConfigurazioneController#getDefaultSalConfigurazioneFile(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/default_sal_configurazione/file"
+    ]
+  },
+  {
+    "handler": "it.pon2._02_rendpers._04_controllers.RendPersV3Controller#post(int, int, List)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/rendpers/v3/{idRisorsa}/{periodo}"
+    ]
+  },
+  {
+    "handler": "it.pon2._11_att.AttivitaController#getAttivitaByProgetto(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/attivita"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.SingleValueController#removeDefinizione(Integer, Integer, Derivabile, Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/single_value/{idSingleValue}",
+      "/progetto/{idProgetto}/{derivabile}/single_value/{idSingleValue}"
+    ]
+  },
+  {
+    "handler": "it.pon2._01_presenze._04_controllers.VPresenzeController#get()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/presenze/"
+    ]
+  },
+  {
+    "handler": "it.pon2._09_prog.CategoriaController#getCategoria(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/categoria/{idCategoria}"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.ReorderRegoleController#updateRegoleDerivabiliOrder(Integer, Derivabile, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/{derivabile}/regola/order"
+    ]
+  },
+  {
+    "handler": "it.pon2._01_presenze._04_controllers.InsertController#handleFileUpload(MultipartFile)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/upload"
+    ]
+  },
+  {
+    "handler": "it.pon2._06_tag._04_controllers.TagControllerV3#update(long, TagDTOV3)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/tag/v3/{idTag}"
+    ]
+  },
+  {
+    "handler": "it.pon2._09_prog.CategoriaController#createCategoria(String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/categoria"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.ManualeController#insertRegola(Integer, Integer, Derivabile, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/{derivabile}/manuale",
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/manuale"
+    ]
+  },
+  {
+    "handler": "it.pon2._45_periodo_inizio_previsione.PeriodoConsuntivazioneCompletaController#get(Integer)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/periodo-consuntivazione-completa"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.RegoleController#getRegole(Integer, Integer, Derivabile)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/{derivabile}/regola",
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/regola"
+    ]
+  },
+  {
+    "handler": "it.pon2._32_rapp._04_controllers.SalRapportiniController#getRapportiniStatistics()",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/rapportini/statistics"
+    ]
+  },
+  {
+    "handler": "it.pon2._20_sal.SalController#deleteSal(Integer, Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/sal/{idSal}"
+    ]
+  },
+  {
+    "handler": "it.pon2._24_cons.SpostamentoController#unlockBatch(Integer, Integer, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/consuntivato/move_to/sal/{idSal}"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.ReorderRegoleController#updateRegoleQualificazioneOrder(Integer, Integer, String)",
+    "methods": [
+      "PUT"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/regola/order"
+    ]
+  },
+  {
+    "handler": "it.pon2._09_prog.CategoriaController#deleteCategoria(Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/categoria/{idCategoria}"
+    ]
+  },
+  {
+    "handler": "org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)",
+    "methods": [],
+    "patterns": [
+      "/error"
+    ]
+  },
+  {
+    "handler": "it.pon2._11_att.AttivitaController#deleteAttivita(Integer, Integer)",
+    "methods": [
+      "DELETE"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/attivita/{idAttivita}"
+    ]
+  },
+  {
+    "handler": "it.pon2._14_dv.RegoleController#insertRegole(Integer, Integer, Derivabile, String)",
+    "methods": [
+      "POST"
+    ],
+    "patterns": [
+      "/progetto/{idProgetto}/{derivabile}/regola/batch",
+      "/progetto/{idProgetto}/qualificazione/{idQualificazione}/regola/batch"
+    ]
+  },
+  {
+    "handler": "it.pon2._02_rendpers._04_controllers.RendPersV3Controller#get(int, int)",
+    "methods": [
+      "GET"
+    ],
+    "patterns": [
+      "/rendpers/v3/{idRisorsa}/{periodo}"
+    ]
+  },
+  {
+    "handler": "ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/]]"
+  },
+  {
+    "handler": "ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]"
+  }
+]
