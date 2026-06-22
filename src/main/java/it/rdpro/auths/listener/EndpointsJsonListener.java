@@ -17,7 +17,7 @@ public class EndpointsJsonListener {
 
 	private static final Logger logger = LoggerFactory.getLogger(EndpointsJsonListener.class);
 
-	//@EventListener(ApplicationReadyEvent.class)
+	@EventListener(ApplicationReadyEvent.class)
 	public void onApplicationReady() {
 		try {
 			ObjectMapper mapper = new ObjectMapper();
