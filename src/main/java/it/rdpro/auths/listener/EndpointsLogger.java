@@ -13,11 +13,11 @@ import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 
 @Component
-public class EndpointsJsonListener {
+public class EndpointsLogger {
 
-	private static final Logger logger = LoggerFactory.getLogger(EndpointsJsonListener.class);
+	private static final Logger logger = LoggerFactory.getLogger(EndpointsLogger.class);
 
-	@EventListener(ApplicationReadyEvent.class)
+	//@EventListener(ApplicationReadyEvent.class)
 	public void onApplicationReady() {
 		try {
 			ObjectMapper mapper = new ObjectMapper();
